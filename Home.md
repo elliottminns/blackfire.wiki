@@ -13,4 +13,6 @@ A Node/Express Inspired Web Framework for Swift that works on iOS, OS X, and Ubu
 
 ## Roadmap
 
+For the proposed features in the next major release, check out the [Roadmap](#Roadmap)
+
 ## Getting Started
