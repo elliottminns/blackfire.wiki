@@ -10,3 +10,4 @@ The current proposed features for the 1.0 release are:
 * Sub Applications
 * Parameters Handlers
 * JSONP
+* libuv
