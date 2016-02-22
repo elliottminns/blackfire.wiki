@@ -7,6 +7,7 @@ Guide
 * [Routing](Routing)
 * [Response](Response)
 * [Request](Request)
+* [Middleware](Middleware)
 * [Database](Database)
 * [Controllers](Controllers)
 * [View Engine](View Engine)
