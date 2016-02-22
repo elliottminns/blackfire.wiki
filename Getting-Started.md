@@ -38,3 +38,43 @@ app.listen(port: 3000) { error in
 ```
 
 If you are having trouble connecting, make sure your ports are open. Check out `apt-get ufw` for simple port management.
+
+
+## Hello World
+
+First create a directory named `MyApp`, change to it, create a file called `Package.swift` and add the following code.
+
+```swift
+import PackageDescription
+
+let package = Package(name: "MyApp",
+    dependencies: [
+        .Package(url: "https://github.com/elliottminns/blackfish.git", majorVersion: 0)
+    ]
+)
+```
+
+In the myapp directory, create a directory named `Sources`, add a file inside called `main.swift` and add the following code:
+
+```swift
+import Blackfish
+
+let app = Blackfish()
+
+app.get("/") { request, response in
+    response.send(text: "Hello world")
+}
+
+app.listen(port: 3000) { error in 
+    print(error ?? "App listening on port \(app.port)"
+}
+```
+
+Run the app with the following command
+
+```
+$ swift build && .build/debug/MyApp
+```
+
+Then, load `http://localhost:3000/` in a browser to see the output.
+
