@@ -120,3 +120,55 @@ app.use(path: "/birds", router: router)
 ```
 
 The app will now be able to handle requests to `/birds` and `/birds/about`.
+
+## Controller
+
+You can also create `Controller` objects that can be used to manage multiple routes.
+
+To create a custom controller, you must inherit from the `Controller` protocol, and implement the `routes` function:
+
+```
+WhaleController.swift
+```
+
+```swift 
+import Blackfish
+
+class WhaleController: Controller {
+
+   func routes(router: Router) {
+        router.get("/", handler: index)
+        router.post("/about", handler: about)
+    }
+    
+    // Variable Handler
+    var index: Route.Handler {
+        return { request, response in
+            response.send(text: "Whales Home")
+        }
+    }
+    
+    // Function handler
+    func about(request: Request, response: Response) {
+        response.send(text: "About Whales")
+    }
+}
+```
+
+Handlers can be either closures or functions that take a `Request` and `Response` as their parameters.
+
+Now, in your `main.swift` file, you can add the controller to the app
+
+```
+main.swift
+```
+
+```swift
+
+let whaleController = WhaleController()
+
+app.use(path: "/whales", controller: whaleController)
+
+```
+
+The app will now be able to handle requests to `/whales` and `/whales/about`.
