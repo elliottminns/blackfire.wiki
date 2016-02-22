@@ -20,15 +20,15 @@ app.get("/user/:id") { req, res in
 
 ## Properties
 
-### let request.method: Method
+#### let request.method: Method
 
-### var parameters: [String: String]
+#### var parameters: [String: String]
 
-### var data: [String: Any]
+#### var data: [String: Any]
 
 ### var cookies: [String: String]
 
-### var path: String
+#### var path: String
 
 ### var body: Data
 
