@@ -26,20 +26,20 @@ app.get("/user/:id") { req, res in
 
 #### var data: [String: Any]
 
-### var cookies: [String: String]
+#### var cookies: [String: String]
 
 #### var path: String
 
-### var body: Data
+#### var body: Data
 
-### var address: String
+#### var address: String
 
-### var files: [String: [MultipartFiles]]
+#### var files: [String: [MultipartFiles]]
 
-### var session: Session
+#### var session: Session
 
 ## Methods
 
-### request.getHeader(String) -> String?
+#### request.getHeader(String) -> String?
 
-### request.setValue(String, forHeader: String)
+#### request.setValue(String, forHeader: String)
