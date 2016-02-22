@@ -19,3 +19,38 @@ app.get("/user/:id") { req, res in
     res.send(text: 'user ' + req.data["id"])
 }
 ```
+
+## Methods
+
+### response.send(text: String)
+
+Sends a plain text string back with the Content-Type of `text/plain`
+
+### response.send(html: String)
+
+Sends back html with the Content-Type of `text/html`
+
+### response.send(json: Any)
+
+Sends back an object in json format with the Content-Type of `application/json`
+
+```swift
+app.get("/") { request, response in
+    let data = ["Hello": "World"]
+    response.send(json: data)
+}
+```
+
+The response will be `{"Hello": "World"}
+
+### response.render(String)
+
+Renders a view object found in the `Resources` directory. See [View Engines](View Engine) for more details.
+
+e.g.
+
+```swift
+app.get("/") { request, response in
+    response.render("index.html")
+}
+```
