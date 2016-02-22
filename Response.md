@@ -20,7 +20,32 @@ app.get("/user/:id") { req, res in
 }
 ```
 
+## Properties
+
+### response.status - Status
+
+The status of the request, as chosen by one of the status enum
+
+```swift
+public enum Status {
+    case OK, Created, Accepted, NoContent
+    case MovedPermanently
+    case BadRequest, Unauthorized, Forbidden, NotFound
+    case ServerError
+    case Unknown
+    case Custom(Int)
+}
+```
+
+### response.text - String
+
+The text body to send back with the response.
+
 ## Methods
+
+### response.send() 
+
+Sends back a response with whatever configuration has been set on the properties.
 
 ### response.send(text: String)
 
