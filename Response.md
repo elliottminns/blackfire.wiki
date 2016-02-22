@@ -41,7 +41,7 @@ app.get("/") { request, response in
 }
 ```
 
-The response will be `{"Hello": "World"}
+The response will be `{"Hello": "World"}`
 
 ### response.render(String)
 
