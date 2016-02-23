@@ -23,3 +23,20 @@ A Blackfish application can use the following types of middleware:
 
 You can load application-level and router-level middleware with an optional mount path. You can also load a series of middleware functions together, which creates a sub-stack of the middleware system at a mount point.
 
+## Application-level middleware
+
+Bind application-level middleware to an instance of the app object by using the `app.use(middleware: )` and `app.METHOD()` functions, where `METHOD` is the HTTP method of the request that the middleware function handles (such as GET, PUT, or POST) in lowercase.
+
+This example shows a middleware function with no mount path. The function is executed every time the app receives a request.
+
+```swift
+import Blackfish
+
+let app = Blackfish()
+
+app.use { request, response, next in
+    print("Time: \(NSDate())")
+    next()
+}
+
+```
