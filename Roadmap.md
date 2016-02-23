@@ -8,6 +8,6 @@ The current proposed features for the 1.0 release are:
 
 * Outbound HTTP Requests
 * Sub Applications
-* ~~Parameter Handling~~
+* Parameter Handling (Complete)
 * JSONP
 * libuv
