@@ -4,7 +4,7 @@ Creating the Server is as simple as in the Hello World example.
 
 ```swift
 // Creates an instance of the server
-let app = Blackfish()
+let app = BlackfishApp()
 
 app.get("/") { request, response in
     response.send(text: "Hello world")
