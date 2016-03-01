@@ -7,7 +7,7 @@ The following code is an example of a very basic route.
 ```swift
 import Blackfish
 
-let app = Blackfish()
+let app = BlackfishApp()
 
 // respond with "hello world" when a GET request is made to the homepage
 app.get("/") { request, response in
