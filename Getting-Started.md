@@ -23,7 +23,7 @@ Then, in your `main.swift` file create an instance of Blackfish
 ```swift
 import Blackfish
 
-let app = Blackfish()
+let app = BlackfishApp()
 
 // Add routes
 app.get("/") { request, response in
@@ -59,7 +59,7 @@ In the myapp directory, create a directory named `Sources`, add a file inside ca
 ```swift
 import Blackfish
 
-let app = Blackfish()
+let app = BlackfishApp()
 
 app.get("/") { request, response in
     response.send(text: "Hello world")
