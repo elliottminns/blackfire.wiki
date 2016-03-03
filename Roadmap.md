@@ -6,7 +6,7 @@ Below is the current roadmap for major release versions. Please feel free to con
 
 The current proposed features for the 1.0 release are:
 
-* Outbound HTTP Requests
+* ~~Outbound HTTP Requests~~ (Complete via [Narwhal](https://github.com/elliottminns/narwhal))
 * Sub Applications
 * ~~Logging~~ (Complete)
 * ~~Parameter Handling~~ (Complete)
