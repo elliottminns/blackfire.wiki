@@ -4,6 +4,30 @@ You must have Swift 2.2 or later installed. You can learn more about Swift 2.2 a
 
 Blackfish is tested using the latest Swift **Development** snapshots, with current testing using snapshot [February 8, 2016](https://swift.org/download/)
 
+You also need to have [libuv](https://github.com/libuv/libuv) installed.
+
+You can install this using either homebrew on OS X or apt-get on Ubuntu
+
+OS X
+
+```
+$ brew install libuv
+```
+
+Ubuntu
+
+```
+$ apt-get install libuv
+```
+
+To build a Blackfish app, you must call `swift build` and add your libuv linker path
+
+```
+$ swift build -Xlinker -L/usr/local/lib
+```
+
+See the [Blackfish Example](https://github.com/elliottminns/blackfish-example) for more details, and how to create a `makefile`
+
 ## Setting up the project.
 
 Starting the app is a simple process.
@@ -73,8 +97,7 @@ app.listen(port: 3000) { error in
 Run the app with the following command
 
 ```
-$ swift build && .build/debug/MyApp
+$ swift build -Xlinker -L/usr/local/lib && .build/debug/MyApp
 ```
 
 Then, load `http://localhost:3000/` in a browser to see the output.
-
