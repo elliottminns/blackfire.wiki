@@ -6,7 +6,7 @@ Blackfish is tested using the latest Swift **Development** snapshots, with curre
 
 You also need to have [libuv](https://github.com/libuv/libuv) installed.
 
-You can install this using either homebrew on OS X or apt-get on Ubuntu
+You can install this using either `homebrew` on OS X or `apt-get` on Ubuntu
 
 OS X
 
@@ -17,7 +17,7 @@ $ brew install libuv
 Ubuntu
 
 ```
-$ apt-get install libuv
+$ apt-get install libuv-dev
 ```
 
 To build a Blackfish app, you must call `swift build` and add your libuv linker path
