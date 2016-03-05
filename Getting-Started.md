@@ -17,19 +17,18 @@ $ brew install libuv
 Ubuntu
 
 ```
-$ apt-get install libuv-dev
+$ sudo apt-get install automake libtool
+$ curl -O http://dist.libuv.org/dist/v1.8.0/libuv-v1.8.0.tar.gz
+$ tar xzf libuv-v1.8.0.tar.gz
+$ cd libuv-v1.8.0 && sh autogen.sh
+$ ./configure                                                       
+$ make && sudo make install
 ```
 
 To build a Blackfish app, you must call `swift build` and add your libuv linker path
 
-OS X:
 ```
 $ swift build -Xlinker -L/usr/local/lib
-```
-
-Linux:
-```
-$ swift build -Xlinker -L/usr/lib
 ```
 
 See the [Blackfish Example](https://github.com/elliottminns/blackfish-example) for more details, and how to create a `makefile`
@@ -103,14 +102,9 @@ app.listen(port: 3000) { error in
 Run the app with the following command
 To build a Blackfish app, you must call `swift build` and add your libuv linker path
 
-OS X:
 ```
 $ swift build -Xlinker -L/usr/local/lib && .build/debug/MyApp
 ```
 
-Linux:
-```
-$ swift build -Xlinker -L/usr/lib && .build/debug/MyApp
-```
 
 Then, load `http://localhost:3000/` in a browser to see the output.
